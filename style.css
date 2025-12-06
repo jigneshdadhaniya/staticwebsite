@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #232526, #414345);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 35px 45px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.icon {
+  width: 64px;
+  margin-bottom: 15px;
+}
+
+.aws {
+  width: 80px;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.85;
+}
